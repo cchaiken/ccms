@@ -40,14 +40,15 @@ Picture yourself in your finest, grab a spatula for a microphone and sing your f
 **Play with a musical phrase.**
 
 Sing the chorus of a favorite song. When you reach the end, repeat a phrase and stretch it out. Try singing it softly, then with a little more enthusiasm. Which version do you enjoy most?
-**
-Explore the piano.**
+
+**Explore the piano**
 
 Play two adjacent notes back and forth quickly to create a trill. Try adding that little musical flourish to a familiar melody. Listen to how it changes the character of the song.
 Make music together.
 Ask someone to sing the melody while you hum along or create a harmony. Take turns making up endings. You may find yourselves laughing and wanting to do it all over again!
 
 **Give Yourself Permission to Play**
+
 There is something so delightful about discovering what your voice can do or what your fingers can create at the piano when you allow yourself the freedom to experiment.
 Children do this so naturally. Wouldn’t it be wonderful if we gave ourselves that same freedom as adults?
 This holiday season, I invite you to explore, experiment and play.
