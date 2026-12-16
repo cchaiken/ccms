@@ -47,7 +47,7 @@ Play two adjacent notes back and forth quickly to create a trill. Try adding tha
 Make music together.
 Ask someone to sing the melody while you hum along or create a harmony. Take turns making up endings. You may find yourselves laughing and wanting to do it all over again!
 
-**Give Yourself Permission to Play**
+**Give yourself permission to play**
 
 There is something so delightful about discovering what your voice can do or what your fingers can create at the piano when you allow yourself the freedom to experiment.
 Children do this so naturally. Wouldn’t it be wonderful if we gave ourselves that same freedom as adults?
