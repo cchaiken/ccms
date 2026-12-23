@@ -37,4 +37,5 @@ I'd love to hear your story. Which song will you be singing?
 
 ### Make Room for Music in the New Year
 Is there a song you've always wanted to sing or a piece you've imagined playing? I offer voice and piano lessons at my Mill Valley Studio and online. 
+
 **Let's play music together!**
